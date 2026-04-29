@@ -1,0 +1,33 @@
+<footer>
+    <div class="footer-marquee">
+        <div class="marquee-content">
+            DESIGNED & DEVELOPED BY KARTHIKEYEN | <%= systemStatus.platform.toUpperCase() %> | HIGH PERFORMANCE
+                NODE.JS SERVER
+        </div>
+    </div>
+    <div class="container footer-content">
+        <div class="visitor-analytics">
+            <span class="analytics-item"><i class="ri-user-follow-line"></i> Total: <span>
+                    <%= analytics.total %>
+                </span></span>
+            <span class="analytics-item"><i class="ri-group-line"></i> Unique: <span>
+                    <%= analytics.unique %>
+                </span></span>
+            <span class="analytics-item"><i class="ri-flashlight-line"></i> Today: <span>
+                    <%= analytics.today %>
+                </span></span>
+        </div>
+        <p>..........Engineered for the future..........</p>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<!-- GSAP for Animations -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="/js/script.js"></script>
+<script src="/js/contact.js"></script>
+<script src="/js/system_interface.js?v=<%= Date.now() %>"></script>
+</body>
+
+</html>

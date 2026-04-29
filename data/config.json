@@ -1,0 +1,12 @@
+{
+  "features": {
+    "liveStatus": true,
+    "analytics": true,
+    "logViewer": true,
+    "engineerMode": true,
+    "debugMode": false
+  },
+  "env": {
+    "debug": false
+  }
+}
